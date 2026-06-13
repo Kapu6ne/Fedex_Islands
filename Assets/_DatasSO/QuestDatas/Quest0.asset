@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e2b3d906a1f33042bd0ac143174fab6, type: 3}
+  m_Name: Quest0
+  m_EditorClassIdentifier: Assembly-CSharp::QuestsInfoSO
+  questID: 0
+  questTitle: "Une collection incompl\xE8te"
+  itemQuest: {fileID: 11400000, guid: 5718245651d0d0b46b04fae66b293450, type: 2}
+  wrongItems:
+  - {fileID: 11400000, guid: a387e2a1dbbc42d4fb6af98dc7c858a1, type: 2}
+  goalItemToCollect: 5
+  targetShoot: {fileID: 0}
+  goalShoot: 0
+  otherItemsToActivateCollection: []
+  firstSentence: Il me manque des coquillages dans ma collection
+  firstAudio: {fileID: 8300000, guid: ff13b22a34a82b24788ab5eea85e069a, type: 3}
+  progressSentence: Allez, encore un effort !
+  progressAudio: {fileID: 8300000, guid: 786948c2fb270a44e95fffa7ba9146cf, type: 3}
+  lastSentence: "Merci, voici des tomates \xE0 lancer. \\nS\xE9lectionne les dans
+    ta barre d'armes et appuie sur Enter pour les lancer."
+  lastAudio: {fileID: 8300000, guid: 0f71952f707c5ff4fa0b7696ecae44d6, type: 3}
+  itemReward: {fileID: 11400000, guid: eda3b8bcf48715143836b08b6f08887e, type: 2}
+  itemRewardQty: 20

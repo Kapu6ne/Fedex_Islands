@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1746ce934859d5a44be325e49e4c65d0, type: 3}
+  m_Name: Branch
+  m_EditorClassIdentifier: Assembly-CSharp::ItemSO
+  itemName: Branche
+  icon: {fileID: 21300000, guid: dfdd06196dc32a14c82fd9bd07408180, type: 3}
+  maxStackSize: 99
+  itemPrefab: {fileID: 1632134315710261251, guid: 08bb596fd255db14da5512da50a3755c, type: 3}
+  handItemPrefab: {fileID: 0}
+  autoPickup: 0
+  isWeapon: 0
+  hitpoint: 0
+  defaultQtyToAdd: 1
+  defaultQtyToRemove: 0
+  specialInfoText: Impec pour faire un feu !

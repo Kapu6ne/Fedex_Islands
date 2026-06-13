@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e2b3d906a1f33042bd0ac143174fab6, type: 3}
+  m_Name: Quest1
+  m_EditorClassIdentifier: Assembly-CSharp::QuestsInfoSO
+  questID: 1
+  questTitle: Des tortues trop grosses !
+  itemQuest: {fileID: 0}
+  wrongItems: []
+  goalItemToCollect: 0
+  targetShoot: {fileID: 11400000, guid: 30bbbff449e0dae42ab7b95b27c3de5e, type: 2}
+  goalShoot: 3
+  otherItemsToActivateCollection:
+  - {fileID: 11400000, guid: 62f1c5ce5333354418dff9a20a65e463, type: 2}
+  firstSentence: "Humm ces tortues g\xE9antes ne me disent rien qui vaille.\nNe t'en
+    approche surtout pas, elles pourraient t'\xE9craser.\nLance-leur des cailloux
+    pour les faire fuir s'il te plait."
+  firstAudio: {fileID: 0}
+  progressSentence: "Encore un effort !\nReste bien \xE0 distance surtout."
+  progressAudio: {fileID: 0}
+  lastSentence: "Aaaahhh enfin, merci beaucoup.\nJ'en ai profit\xE9 pour r\xE9parer
+    le pont."
+  lastAudio: {fileID: 0}
+  itemReward: {fileID: 0}
+  itemRewardQty: 0

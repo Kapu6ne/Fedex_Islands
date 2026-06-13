@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de299d89ea7c5ef4397b0bfa64a1154e, type: 3}
+  m_Name: TurtlePositions
+  m_EditorClassIdentifier: Assembly-CSharp::DestinationsSO
+  destinationsList:
+  - {x: 29.58, y: 3.28847, z: 38.64}
+  - {x: 24.41, y: 3.28847, z: 39.94}
+  - {x: 0, y: 0, z: 0}
+  - {x: 11.83, y: 0, z: -3.78}
+  - {x: -9.23, y: 0, z: 8.21}
+  - {x: 7.12, y: 0, z: -9.2}
+  - {x: -8.03, y: 0, z: -6.02}
+  - {x: 4.76, y: 0, z: -18.11}
+  - {x: -17.64, y: 0, z: -5.4}
+  - {x: -1.66, y: 0, z: -18.95}
+  - {x: -7.93, y: 0, z: -18.2}
+  - {x: 13.29, y: 0, z: 3.28}
+  - {x: -0.76, y: 0, z: 12.63}
+  - {x: 2.65, y: 0, z: -6.78}
+  - {x: -15.36, y: 0, z: -13.66}
+  - {x: -1, y: 0, z: -12.65}
+  - {x: -3.79, y: 0, z: -4.02}
